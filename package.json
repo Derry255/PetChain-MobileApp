@@ -1,7 +1,7 @@
 {
   "name": "petchain-mobile",
   "version": "1.0.0",
-  "description": "PetChain — Secure pet health records, medication reminders, QR scanning, and emergency SOS, all powered by blockchain verification.",
+  "description": "PetChain \u2014 Secure pet health records, medication reminders, QR scanning, and emergency SOS, all powered by blockchain verification.",
   "author": "PetChain, Inc. <support@petchain.app> (https://petchain.app)",
   "homepage": "https://petchain.app",
   "repository": {
@@ -24,9 +24,9 @@
     "stellar"
   ],
   "scripts": {
-    "start": "APP_ENV=development expo start",
-    "start:staging": "APP_ENV=staging expo start",
-    "start:production": "APP_ENV=production expo start",
+    "start": "node init && APP_ENV=development expo start",
+    "start:staging": "node init && APP_ENV=staging expo start",
+    "start:production": "node init && APP_ENV=production expo start",
     "eas:build:dev": "eas build --platform all --profile development",
     "eas:build:preview": "eas build --platform all --profile preview",
     "eas:build:prod": "eas build --platform all --profile production",
